@@ -1,1 +1,7 @@
-$ sc vsco <username>/media/<post_id>
+# VSCO
+## `$ sc vsco --help`
+Command for scarping vsco post file.
+### Usage
+`$ sc vsco [POST]`
+### Options
+`-h`, `--headless`  Toggle for background scraping.
