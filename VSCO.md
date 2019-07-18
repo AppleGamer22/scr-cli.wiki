@@ -1,0 +1,1 @@
+$ sc vsco <username>/media/<post_id>
