@@ -1,7 +1,6 @@
-# VSCO
-## `$ sc vsco --help`
+# `$ sc vsco --help`
 Command for scarping vsco post file.
-### Usage
+## Usage
 `$ sc vsco [POST]`
-### Options
+## Options
 `-h`, `--headless`  Toggle for background scraping.
