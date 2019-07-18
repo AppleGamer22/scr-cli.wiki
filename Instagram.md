@@ -1,7 +1,6 @@
-# Instgram
-## `$ sc instagram --help`
+# `$ sc instagram --help`
 Command for scarping Instagram post files.
-### Usage
+## Usage
 `$ sc instagram [POST]`
-### Options
+## Options
 `-h`, `--headless`  Toggle for background scraping.
