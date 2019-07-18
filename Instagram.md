@@ -1,0 +1,1 @@
+$ sc instagram <post_id>
