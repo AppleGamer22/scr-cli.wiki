@@ -1,6 +1,6 @@
-# $ sc --help
+# `$ sc --help`
 ## Usage
-$ sc [COMMAND]
+$ `sc [COMMAND]`
 ## Commands
 * `auth`: Command for supported social network(s) authentication.
 * `commands`: list all the commands
