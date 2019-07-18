@@ -1,3 +1,4 @@
+# $ sc --help
 ## Usage
 $ sc [COMMAND]
 ## Commands
