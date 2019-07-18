@@ -1,1 +1,1 @@
-# $ sc instagram <post_id>**
+# $ sc instagram <post_id>
