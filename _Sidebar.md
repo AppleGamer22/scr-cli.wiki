@@ -12,4 +12,4 @@
   * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/VSCO#options)**
 * **[Log out](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-out)**
   * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-out#usage)**
-  * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-out#option
+  * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-out#option)**
