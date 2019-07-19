@@ -1,5 +1,5 @@
 * **[Home](https://github.com/AppleGamer22/Social-Scraper/wiki)**
-* **[Log in](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in)***
+* **[Log in](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in)**
   * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in#usage)**
   * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in#options)**
 * **[Instagram](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram)**
