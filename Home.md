@@ -1,4 +1,9 @@
 # `$ sc --help`
+## Prerequisites
+* Google Chrome browser
+* Unix terminal
+* Node.js
+* Node Package Manager (NPM)
 ## Usage
 `$ sc [COMMAND]`
 ## Commands
