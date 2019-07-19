@@ -1,6 +1,6 @@
 # `$ sc --help`
 ## Usage
-$ `sc [COMMAND]`
+`$ sc [COMMAND]`
 ## Commands
 * `login`: Command for supported social network log-in.
 * `logout`: Command for supported social network log-out.
