@@ -1,4 +1,7 @@
 * **[Home](https://github.com/AppleGamer22/Social-Scraper/wiki)**
+  * **[Prerequisites](https://github.com/AppleGamer22/Social-Scraper/wiki#prerequisites)**
+  * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki#usage)**
+  * **[Commands](https://github.com/AppleGamer22/Social-Scraper/wiki#commands)**
 * **[Log in](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in)**
   * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in#usage)**
   * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in#options)**
