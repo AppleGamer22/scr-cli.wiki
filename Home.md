@@ -1,11 +1,11 @@
-# `$ sc --help`
+# `$ scr --help`
 ## Prerequisites
 * Google Chrome browser
 * Unix terminal
 * Node.js
 * Node Package Manager (NPM)
 ## Usage
-`$ sc [COMMAND]`
+`$ scr [COMMAND]`
 ## Commands
 * `login`: Command for supported social network log-in.
 * `logout`: Command for supported social network log-out.
