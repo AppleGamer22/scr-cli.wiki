@@ -10,7 +10,7 @@ Command for scarping Instagram post files.
 ## Options
 * `-h`, `--headless`: Toggle for background scraping.
 ## How Does It Work?
-1. The user puts Instagram/VSCO credentials ahead of post scraping.
+1. The user puts Instagram credentials ahead of post scraping.
 2. The Chromium bot will remember the credentials entered the login form of the selected social network.
 3. The user specifies the social network and the desired post ID.
 4. The Chromium bot browser is opened.
