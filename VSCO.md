@@ -6,7 +6,7 @@ Command for scarping vsco post file.
 3. Type your VSCO password in the `password:` input.
 4. Wait until `> Log-in successful.` is printed.
 ## Usage
-`$ scr vsco [POST]`
+`$ scr vsco POST`
 ## Options
 * `-h`, `--headless`: Toggle for background scraping.
 ## How Does It Work?
