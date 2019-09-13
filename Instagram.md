@@ -6,7 +6,7 @@ Command for scarping Instagram post files.
 3. Type your Instagram password in the `password:` input.
 4. Wait until `> Log-in successful.` is printed.
 ## Usage
-`$ scr instagram [POST]`
+`$ scr instagram POST`
 ## Options
 * `-h`, `--headless`: Toggle for background scraping.
 ## How Does It Work?
