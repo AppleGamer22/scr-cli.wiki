@@ -6,10 +6,10 @@
 * **[Log in](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in)**
   * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in#usage)**
   * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in#options)**
-* **[Instagram Posts](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram)**
-  * **[Before Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram#before-usage)**
-  * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram#usage)**
-  * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram#options)**
+* **[Instagram Posts](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram-Posts)**
+  * **[Before Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram-Posts#before-usage)**
+  * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram-Posts#usage)**
+  * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/Instagram-Posts#options)**
 * **[Instagram Highlights](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Highlights)**
   * **[Before Usage](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Highlights#before-usage)**
   * **[Usage](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Highlights#usage)**
