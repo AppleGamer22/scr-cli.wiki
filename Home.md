@@ -11,7 +11,7 @@
 > * **(XI)** accessing any content on the Service through any technology or means other than those provided or authorized by the Service,
 > * **(XII)** bypassing the measures we may use to prevent or restrict access to the Service, including without limitation features that prevent or restrict use or copying of any content or enforce limitations on use of the Service or the content therein.
 ## Prerequisites
-* Google Chrome browser
+* Google Chrome web browser
 * Unix terminal
 * Node.js
 * Node Package Manager (NPM)
