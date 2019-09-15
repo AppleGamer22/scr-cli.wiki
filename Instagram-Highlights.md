@@ -1,5 +1,5 @@
 # `$ scr highlight --help`
-Command for scraping Instagram post files.
+Command for scraping Instagram highlight files.
 ## Before Usage
 1. Run [`$ scr login --instagram`.](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-in)
 2. Type your Instagram username in the `username:` input.
