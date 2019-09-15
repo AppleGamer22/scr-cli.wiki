@@ -20,10 +20,10 @@
 ## Commands
 * `login`: Command for supported social network log-in.
 * `logout`: Command for supported social network log-out.
-* `facebook`: Command for scarping Facebook post files.
+* `facebook`: Command for scraping Facebook post files.
 * `help`: display help for sc
-* `instagram`: Command for scarping Instagram post files.
-* `vsco`: Command for scarping VSCO post files.
+* `instagram`: Command for scraping Instagram post files.
+* `vsco`: Command for scraping VSCO post files.
 ## How Does It Work?
 1. The user puts Instagram/VSCO credentials ahead of post scraping.
 2. The Chromium bot will remember the credentials entered the login form of the selected social network.
