@@ -1,4 +1,5 @@
 * **[Home](https://github.com/AppleGamer22/Social-Scraper/wiki)**
+  * **[Usage Responsibilities](https://github.com/AppleGamer22/scr-cli/wiki#usage-responsibilities)**
   * **[Prerequisites](https://github.com/AppleGamer22/Social-Scraper/wiki#prerequisites)**
   * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki#usage)**
   * **[Commands](https://github.com/AppleGamer22/Social-Scraper/wiki#commands)**
