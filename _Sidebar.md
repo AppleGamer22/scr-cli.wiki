@@ -14,6 +14,10 @@
   * **[Before Usage](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Highlights#before-usage)**
   * **[Usage](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Highlights#usage)**
   * **[Options](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Highlights#options)**
+* **[Instagram Stories](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Stories)**
+  * **[Before Usage](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Stories#before-usage)**
+  * **[Usage](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Stories#usage)**
+  * **[Options](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Stories#options)**
 * **[VSCO](https://github.com/AppleGamer22/Social-Scraper/wiki/VSCO)**
   * **[Before Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/VSCO#before-usage)**
   * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/VSCO#usage)**
