@@ -1,1 +1,1 @@
-_**[https://www.npmjs.com/package/@applegamer22/social-scraper](https://www.npmjs.com/package/@applegamer22/social-scraper)**_
+_**[https://www.npmjs.com/package/@applegamer22/scr-cli](https://www.npmjs.com/package/@applegamer22/scr-cli)**_
