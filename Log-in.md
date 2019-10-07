@@ -7,4 +7,3 @@ Command for supported social networks authentication.
 4. Wait until `> Log-in successful.` is printed.
 ## Options
 * `-i`, `--instagram`: Toggle for Instagram log-in.
-* `-v`, `--vsco`: Toggle for VSCO log-in.
