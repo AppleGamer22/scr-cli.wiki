@@ -5,4 +5,3 @@ Command for supported social networks authentication.
 2. Wait until `> Log-out successful.` is printed.
 ## Options
 * `-i`, `--instagram`: Toggle for Instagram log-out.
-* `-v`, `--vsco`: Toggle for VSCO log-out.
