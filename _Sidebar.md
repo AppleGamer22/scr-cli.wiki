@@ -18,8 +18,10 @@
   * **[Before Usage](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Stories#before-usage)**
   * **[Usage](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Stories#usage)**
   * **[Options](https://github.com/AppleGamer22/scr-cli/wiki/Instagram-Stories#options)**
+* **[TikTok](https://github.com/AppleGamer22/Social-Scraper/wiki/TikTok)**
+  * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/TikTok#usage)**
+  * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/TikTok#options)**
 * **[VSCO](https://github.com/AppleGamer22/Social-Scraper/wiki/VSCO)**
-  * **[Before Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/VSCO#before-usage)**
   * **[Usage](https://github.com/AppleGamer22/Social-Scraper/wiki/VSCO#usage)**
   * **[Options](https://github.com/AppleGamer22/Social-Scraper/wiki/VSCO#options)**
 * **[Log out](https://github.com/AppleGamer22/Social-Scraper/wiki/Log-out)**
