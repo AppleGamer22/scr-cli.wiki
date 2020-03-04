@@ -1,9 +1,5 @@
 # `$ scr tiktok --help`
 Command for scraping TikTok post file.
-## Before Usage
-1. Type your VSCO username in the `username:` input.
-2. Type your VSCO password in the `password:` input.
-3. Wait until `> Log-in successful.` is printed.
 ## Usage
 `$ scr tiktok POST`
 ## Options
