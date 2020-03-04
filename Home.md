@@ -21,8 +21,9 @@
 * `login`: Command for supported social network log-in.
 * `logout`: Command for supported social network log-out.
 * `facebook`: Command for scraping Facebook post files.
-* `help`: display help for sc
+* `help`: display help for scr
 * `instagram`: Command for scraping Instagram post files.
+* `tiktok`: Command for scraping TikTok post files.
 * `vsco`: Command for scraping VSCO post files.
 ## How Does It Work?
 1. The user puts Instagram/VSCO credentials ahead of post scraping.
