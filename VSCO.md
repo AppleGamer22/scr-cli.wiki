@@ -1,9 +1,5 @@
 # `$ scr vsco --help`
 Command for scraping VSCO post file.
-## Before Usage
-1. Type your VSCO username in the `username:` input.
-2. Type your VSCO password in the `password:` input.
-3. Wait until `> Log-in successful.` is printed.
 ## Usage
 `$ scr vsco POST`
 ## Options
