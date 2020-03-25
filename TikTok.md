@@ -5,7 +5,7 @@ Command for scraping TikTok post file.
 > You may not:
 > * use automated scripts to collect information from or otherwise interact with the Services;
 ## Usage
-`$ scr tiktok POST`
+`$ scr tiktok USER POST`
 ## Options
 * `-h`, `--headless`: Toggle for background scraping.
 ## How Does It Work?
